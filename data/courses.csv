@@ -1,0 +1,9 @@
+course_id,course_name,description
+DATA200,Data Science,Provides insight about DS and Python
+DATA220,Data Structures,"Arrays, linked lists, trees, and graphs"
+DATA240,Database Management,"SQL, NoSQL, and relational design"
+CS101,Intro to Computer Science,Fundamentals of programming and CS
+CS201,Object-Oriented Programming,OOP principles in Java and Python
+MATH201,Linear Algebra,"Vectors, matrices, and linear transformations"
+MATH210,Statistics,"Probability, distributions, and hypothesis testing"
+ENG100,Technical Writing,Writing for science and technology audiences

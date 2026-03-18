@@ -1,0 +1,13 @@
+professor_id,professor_name,rank,course_id
+micheal@mycsu.edu,Micheal John,Senior Professor,DATA200
+micheal@mycsu.edu,Micheal John,Senior Professor,DATA220
+micheal@mycsu.edu,Micheal John,Senior Professor,DATA240
+sarah@mycsu.edu,Sarah Williams,Associate Professor,MATH201
+sarah@mycsu.edu,Sarah Williams,Associate Professor,MATH210
+james@mycsu.edu,James Chen,Assistant Professor,CS101
+james@mycsu.edu,James Chen,Assistant Professor,CS201
+linda@mycsu.edu,Linda Martinez,Senior Professor,ENG100
+linda@mycsu.edu,Linda Martinez,Senior Professor,CS101
+robert@mycsu.edu,Robert Kim,Adjunct,DATA200
+patricia@mycsu.edu,Patricia Nguyen,Associate Professor,MATH210
+patricia@mycsu.edu,Patricia Nguyen,Associate Professor,DATA240
